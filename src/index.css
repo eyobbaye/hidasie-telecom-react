@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes orbitPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.45;
+  }
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Kept from the original page so the header showcase timing/positions remain the same. */
+@keyframes slideServices {
+  0%, 12% {
+    transform: translateY(0%);
+  }
+  16%, 28% {
+    transform: translateY(-14.28%);
+  }
+  32%, 44% {
+    transform: translateY(-28.57%);
+  }
+  48%, 60% {
+    transform: translateY(-42.85%);
+  }
+  64%, 76% {
+    transform: translateY(-57.14%);
+  }
+  80%, 92% {
+    transform: translateY(-71.42%);
+  }
+  96%, 100% {
+    transform: translateY(-85.71%);
+  }
+}
+
+@layer utilities {
+  .hero-gradient-overlay {
+    background: linear-gradient(
+      135deg,
+      rgba(7, 23, 44, 0.94) 0%,
+      rgba(11, 37, 69, 0.88) 45%,
+      rgba(19, 64, 116, 0.7) 100%
+    );
+  }
+
+  .gold-accent-line {
+    position: relative;
+  }
+
+  .gold-accent-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 48px;
+    height: 3px;
+    background-color: #d4af37;
+    border-radius: 9999px;
+  }
+
+  .animate-service-slide {
+    animation: slideServices 21s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
+
+  .animate-card-float {
+    animation: cardFloat 4s ease-in-out infinite;
+  }
+
+  .animate-pulse-orbit {
+    animation: orbitPulse 3s ease-in-out infinite;
+  }
+}
