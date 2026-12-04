@@ -98,7 +98,18 @@ export default function Footer() {
           </div>
         </div>
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/75">
-          <p>© 2025 Hidasie Telecom S.C. All rights reserved.</p>
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+            <p>© {new Date().getFullYear()} Hidasie Telecom S.C. All rights reserved.</p>
+            <p>
+              Code with ❤️ by{" "}
+              <a
+                href="mailto:eyob.bay@gmail.com?subject=Hello%20eyob"
+                className="text-[#FBA71C] transition-colors hover:text-white"
+              >
+                eyob
+              </a>
+            </p>
+          </div>
           <p className="mt-2 sm:mt-0 text-[#FBA71C]/90">
             Connecting Every Home, Business, and Community Across Ethiopia.
           </p>
