@@ -22,7 +22,7 @@ const HeadAssets = () => (
 
 // --- Hero Section Component ---
 const HeroSection = () => (
-  <Reveal as="section" className="relative w-full bg-[#024A83] text-white overflow-hidden pt-12 pb-16 px-6">
+  <Reveal as="section" className="relative w-full bg-[#024A83] text-white overflow-hidden px-4 pt-10 pb-12 sm:px-6 lg:pt-12 lg:pb-16">
     <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]"></div>
     <div className="absolute -top-2 -right-32 w-96 h-96 rounded-full bg-[#2473B8]/20 blur-3xl pointer-events-none"></div>
     <div className="absolute bottom-0 left-1/4 w-80 h-80 rounded-full bg-[#FBA71C]/10 blur-2xl pointer-events-none"></div>
@@ -154,7 +154,7 @@ const HeroSection = () => (
 
 // --- EVD & Enterprise Distribution Section ---
 const EVDSection = () => (
-  <Reveal as="section" className="w-full bg-[#F8FAFC] py-16 px-6" id="flagship-evd">
+  <Reveal as="section" className="w-full bg-[#F8FAFC] px-4 py-12 sm:px-6 lg:py-14" id="flagship-evd">
     <Reveal as="div" stagger={0.12} className="max-w-[1440px] mx-auto flex flex-col gap-12">
       {/* Header */}
       <RevealItem as="div" className="flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -430,7 +430,7 @@ const TelebirrSection = () => {
   return (
     <Reveal
       as="section"
-      className="w-full bg-[#EAF3FB] py-16 px-6 relative"
+      className="w-full bg-[#EAF3FB] px-4 py-12 sm:px-6 lg:py-14 relative"
       id="telebirr-ecosystem"
     >
       <Reveal as="div" stagger={0.12} className="max-w-[1440px] mx-auto flex flex-col gap-12">
@@ -1071,7 +1071,8 @@ const TelebirrSection = () => {
               <div className="h-48 w-full rounded-xl overflow-hidden relative shadow-inner">
                 <img
                   className="w-full h-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCppgQ8KOyjyYtDWJXO1r1_baKa4UXRcC1pbQp-IHM1iogr6fpt0DCWlquIHYo7wNO2lebMmBikW-q-TtsP-7HFLsPL_83nlPab1_mAaKr9bhlCtKT3EM-RhiadnZwlP1XZDJi-jyXJzsnidIfd0TUK5OOMyDzqRBF1I5cob2iuop21Y3W3mhwX-bahcMnQAaNMoBeO1pxHbs6bOdYuzYfBpgT4fFp4IdzisdCWF_moS0g8JNQAo4Gb"
+                  // src="https://lh3.googleusercontent.com/aida-public/AB6AXuCppgQ8KOyjyYtDWJXO1r1_baKa4UXRcC1pbQp-IHM1iogr6fpt0DCWlquIHYo7wNO2lebMmBikW-q-TtsP-7HFLsPL_83nlPab1_mAaKr9bhlCtKT3EM-RhiadnZwlP1XZDJi-jyXJzsnidIfd0TUK5OOMyDzqRBF1I5cob2iuop21Y3W3mhwX-bahcMnQAaNMoBeO1pxHbs6bOdYuzYfBpgT4fFp4IdzisdCWF_moS0g8JNQAo4Gb"
+                  src="https://www.reuters.com/resizer/v2/AU5J326QQNKPHK4SGPOHRNSZJE.jpg?auth=a7d873ed605fd296723f8cf906858a8437a674fd3022f7ad725658d7b29e8594"
                   alt="Franchise store"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#024A83]/80 via-transparent to-transparent flex items-end p-4">
@@ -1125,7 +1126,7 @@ const TelebirrSection = () => {
 
 // --- Onboarding 3-Step Process Section ---
 const OnboardingSection = () => (
-  <Reveal as="section" className="w-full bg-[#F8FAFC] py-16 px-6" id="onboarding">
+  <Reveal as="section" className="w-full bg-[#F8FAFC] px-4 py-12 sm:px-6 lg:py-14" id="onboarding">
     <div className="max-w-[1440px] mx-auto flex flex-col gap-12">
       <RevealItem as="div" className="text-center max-w-3xl mx-auto flex flex-col gap-2">
         <span className="text-[12px] text-[#2473B8] font-semibold uppercase tracking-wider">
@@ -1308,7 +1309,7 @@ const OnboardingSection = () => (
 
 // --- Comprehensive Multi-Sector Solutions Section ---
 const MultiSectorSolutions = () => (
-  <Reveal as="section" className="w-full bg-[#EAF3FB] py-16 px-6">
+  <Reveal as="section" className="w-full bg-[#EAF3FB] px-4 py-12 sm:px-6 lg:py-14">
     <div className="max-w-[1440px] mx-auto flex flex-col gap-12">
       <RevealItem as="div" className="flex flex-col gap-1 max-w-3xl">
         <span className="text-[12px] text-[#2473B8] font-semibold uppercase tracking-wider">

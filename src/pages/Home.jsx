@@ -52,24 +52,24 @@ const solutions = [
 const articles = [
   [
     "Nov 29, 2023",
-    "Electronics Airtime E-Air Get Mobile Distribution Expanded to Regions",
-    "Upgraded digital transaction capabilities will empower merchant points and rural consumers to instantly acquire digital tokens securely.",
+    "Ethio Telecom Digital Token Distribution Expanded",
+    "The incumbent telecom operator Ethio Telecom has made its partnership agreement with 20 Master Agents exclusive ahead of the launching.",
     "Distribution",
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuDtAD5x33SoC5goHMZxVn7n7HrnsfUHf_JEViUtK6De16MDHI4VkSbEQzEvv3jmL1Xu9J8__QVruYsnIg-G1Xm66FTorWQLj7uDxEDF5bgKbR3ObQZXk6iZv8JNOYW8e5oKL1_toWpBtFLpvd-2Jyk9NY_RyWBGZRHunhXvTrSbe14M917T8Y8Gs65n1Pgd5Py2yrbNX-JxjnPTkiqSF7kyj_hLYNzDdwSS5QWAUxJtTNP8dCGvI4n1",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaRJpi49fvUL-hWWwv92XVmGUZsgSm3pI1wmw9UBOqvA&s=10",
   ],
   [
     "Nov 21, 2023",
     "Integrated Janitorial and Office Facility Services Launched",
     "Expanding beyond telecom logistics into certified hygiene, facility management, and green corporate spaces for corporate clients.",
     "Corporate Care",
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuBrmiUB-FSJ55eHhTI3lHRpEaMA5rgWAX8pZCbfySmDEiJC9BiEmEPNFa3SecfXagQvqz3DImEbrR1Zo5Y4ge5WOkNKpRIwkUUkcYVrVWSozVXL3He3BMm50cb4oEVVhQ39mEWn9cL5ud6v4ANRdO2Duaml7uigJhKpKO01zZwH_myOFxSEl0V60ZGSi3o4tyiT4QKA-Sa9fCg_HgoCOg4sOFDRzq5bVSP99qiRMZ3rbsgn4amMMpzY",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1eEpj2irW0MIt498vAOzNH6uv2DDkpYkvtutUo8cZJQ&s=10",
   ],
   [
     "Nov 23, 2023",
     "Ethio Telecom Franchised Services Milestone: 800 Stores Unified",
     "Hidasie reinforces its position as the premier master retailer supporting Ethiopian digital infrastructure and customer care standards.",
     "Franchise",
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuB0byS-W1INhB12ASOTtu6TNE6r_cy27am5MislBf4RlM39T9VMBHoZmxUB8Yr-_ZKBLl_wn39U5HB5qoMpJGuIXTk2wK6gmIqZZ-ETB-xmtb_eCLI74XChNyM1Gc_GoJk-ufnJWnP9XR7e6xdJTh42kRhcEBltyR_QKs9Ku26oGGJIVprDOL7C_xKEWCsGbFndRzEH4E4voMhLZi_qI2-hGtinV-W9j9IN1xMMuw8RTzbHf44X1LZe",
+    "https://www.thereporterethiopia.com/wp-content/uploads/2025/01/Ethio-telecom-extends-public-offering-deadline.jpg",
   ],
 ];
 

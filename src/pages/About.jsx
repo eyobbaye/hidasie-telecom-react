@@ -20,7 +20,7 @@ const AboutPage = () => {
   return (
     <div className="min-h-screen bg-[#F8FAFC] pb-24">
       {/* Header Banner */}
-      <Reveal as="section" className="relative overflow-hidden border-b border-slate-800 bg-gradient-to-r from-[#0358A1] to-[#2473B8]  py-14 text-white sm:py-20">
+      <Reveal as="section" className="relative overflow-hidden border-b border-white/20 bg-gradient-to-r from-brand-navy to-brand-lightBlue py-14 text-white sm:py-20">
         {/* Background Decorations */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full border border-brand-gold" />
@@ -31,7 +31,7 @@ const AboutPage = () => {
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb */}
           <nav
-            className="mb-6 flex items-center gap-2 text-xs font-semibold text-slate-400"
+            className="mb-6 flex items-center gap-2 text-xs font-semibold text-white/75"
             aria-label="Breadcrumb"
           >
             <button
@@ -43,7 +43,7 @@ const AboutPage = () => {
               <span>Home</span>
             </button>
 
-            <ChevronRight className="h-3 w-3 text-slate-600" />
+            <ChevronRight className="h-3 w-3 text-white/60" />
 
             <span className="text-brand-gold">About Us</span>
           </nav>
@@ -102,7 +102,7 @@ const AboutPage = () => {
               Our Historic Foundation
             </span>
 
-            <h2 className="text-2xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+            <h2 className="text-2xl font-extrabold leading-tight tracking-tight text-brand-navy sm:text-4xl">
               Empowering Millions Through Broad-Based Public Ownership
             </h2>
 
@@ -130,7 +130,7 @@ const AboutPage = () => {
                   // Add your video modal logic here
                   console.log("Watch Corporate Documentary");
                 }}
-                className="flex cursor-pointer items-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-xs font-bold text-white transition-all hover:bg-slate-800"
+                className="flex cursor-pointer items-center gap-2 rounded-xl bg-brand-navy px-5 py-2.5 text-xs font-bold text-white transition-all hover:bg-brand-dark"
               >
                 <Play className="h-3.5 w-3.5 fill-current text-brand-gold" />
 
@@ -157,7 +157,7 @@ const AboutPage = () => {
               <Compass className="h-6 w-6" />
             </div>
 
-            <h3 className="mb-3 text-xl font-bold text-slate-900">
+            <h3 className="mb-3 text-xl font-bold text-brand-navy">
               Our Corporate Vision
             </h3>
 
@@ -190,11 +190,11 @@ const AboutPage = () => {
 
           {/* Mission Card */}
           <RevealItem className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-8 shadow-sm">
-            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-sky-200 bg-sky-50 text-sky-600">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-brand-navy/10 bg-brand-navy/10 text-brand-navy">
               <Target className="h-6 w-6" />
             </div>
 
-            <h3 className="mb-3 text-xl font-bold text-slate-900">
+            <h3 className="mb-3 text-xl font-bold text-brand-navy">
               Our Corporate Mission
             </h3>
 
@@ -227,7 +227,7 @@ const AboutPage = () => {
           </RevealItem>
         </Reveal>
         {/* Shareholder Structure */}
-        <Reveal as="section" className="mb-16 rounded-3xl border border-slate-800 bg-[#0358A1] p-8 text-white sm:p-12">
+        <Reveal as="section" className="mb-16 rounded-3xl border border-white/20 bg-brand-navy p-8 text-white sm:p-12">
           <div className="mb-8 max-w-3xl">
             <span className="mb-2 block text-xs font-bold uppercase tracking-wider text-brand-gold">
               Equity & Shareholder Trust
@@ -246,14 +246,14 @@ const AboutPage = () => {
           </div>
 
           {/* Statistics */}
-          <div className="grid grid-cols-2 gap-6 border-t border-slate-800 pt-6 md:grid-cols-4">
+          <div className="grid grid-cols-2 gap-6 border-t border-white/20 pt-6 md:grid-cols-4">
             {/* Shareholders */}
             <div>
               <span className="block text-3xl font-extrabold text-brand-gold sm:text-4xl">
                 2.8K+
               </span>
 
-              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-white/70">
                 Active Shareholders
               </span>
             </div>
@@ -264,7 +264,7 @@ const AboutPage = () => {
                 800+
               </span>
 
-              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-white/70">
                 Store Network
               </span>
             </div>
@@ -275,7 +275,7 @@ const AboutPage = () => {
                 2.0K+
               </span>
 
-              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-white/70">
                 Field Sales Agents
               </span>
             </div>
@@ -286,7 +286,7 @@ const AboutPage = () => {
                 13+
               </span>
 
-              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-white/70">
                 Years of Profitability
               </span>
             </div>
