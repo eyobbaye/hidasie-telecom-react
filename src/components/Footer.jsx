@@ -5,18 +5,18 @@ export default function Footer() {
   const socials = [[Facebook, "Facebook"], [Twitter, "Twitter"], [Linkedin, "LinkedIn"], [Send, "Telegram"]];
   return (
     <footer
-      className="bg-brand-navy text-slate-300 border-t-4 border-brand-gold pt-16 pb-8"
+      className="bg-gradient-to-b from-[#024A83] to-[#013662] text-white border-t-4 border-[#FBA71C] pt-16 pb-8"
       id="contact"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
           <div className="lg:col-span-4 space-y-4">
             <img
               src="/assets/logo-primary.webp"
               alt="Hidasie Telecom"
               className="h-12 w-auto object-contain"
             />
-            <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-xs text-white/80 leading-relaxed max-w-sm">
               Providing reliable telecom services and retail solutions when
               looking for automation and reach across all regions with Hidasie
               Telecom nation-building infrastructure.
@@ -26,7 +26,7 @@ export default function Footer() {
                 <a
                   key={label}
                   aria-label={label}
-                  className="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-gold hover:text-brand-navy flex items-center justify-center transition duration-200"
+                  className="w-8 h-8 rounded-full bg-[#0358A1] text-[#FBA71C] hover:bg-[#FBA71C] hover:text-[#013662] flex items-center justify-center transition duration-200"
                   href="#contact"
                 >
                   <Icon size={15} />
@@ -35,20 +35,20 @@ export default function Footer() {
             </div>
           </div>
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">
+            <h4 className="text-sm font-bold text-[#FBA71C] uppercase tracking-wider">
               Contact Us
             </h4>
-            <ul className="text-xs text-slate-400 space-y-2.5">
+            <ul className="text-xs text-white/85 space-y-2.5">
               <li className="flex items-start gap-2">
-                <Phone size={15} className="text-brand-gold shrink-0 mt-0.5" />
+                <Phone size={15} className="text-[#FBA71C] shrink-0 mt-0.5" />
                 <span>+251 114 45 57 11 / 6520</span>
               </li>
               <li className="flex items-start gap-2">
-                <Mail size={15} className="text-brand-gold shrink-0 mt-0.5" />
+                <Mail size={15} className="text-[#FBA71C] shrink-0 mt-0.5" />
                 <span>info@hidasietelecom.et</span>
               </li>
               <li className="flex items-start gap-2">
-                <MapPin size={15} className="text-brand-gold shrink-0 mt-0.5" />
+                <MapPin size={15} className="text-[#FBA71C] shrink-0 mt-0.5" />
                 <span>
                   Tele Garage, Debrezeit Road, 2nd floor Addis Ababa, Ethiopia
                   P.O. BOX: 13149
@@ -57,10 +57,10 @@ export default function Footer() {
             </ul>
           </div>
           <div className="lg:col-span-2 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">
+            <h4 className="text-sm font-bold text-[#FBA71C] uppercase tracking-wider">
               Quick Links
             </h4>
-            <ul className="text-xs text-slate-400 space-y-2">
+            <ul className="text-xs text-white/85 space-y-2">
               {[
                 "Admin Portal",
                 "Agent Wallet",
@@ -70,7 +70,7 @@ export default function Footer() {
               ].map((item) => (
                 <li key={item}>
                   <a
-                    className="hover:text-brand-gold transition-colors"
+                    className="hover:text-[#FBA71C] transition-colors"
                     href="#home"
                   >
                     {item}
@@ -80,13 +80,13 @@ export default function Footer() {
             </ul>
           </div>
           <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">
+            <h4 className="text-sm font-bold text-[#FBA71C] uppercase tracking-wider">
               Our Location
             </h4>
             <span className="text-[11px] text-white font-medium block">
               Headquarters: Addis Ababa
             </span>
-            <div className="overflow-hidden border border-white/20 relative h-28 bg-slate-800">
+            <div className="overflow-hidden border border-white/25 relative h-28 bg-[#013662]">
               <iframe
                 className="w-full h-full"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d886.4027155853472!2d38.757429421303634!3d8.999004860110118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b857bfc04d5bb%3A0x117a3bd8c2173595!2sHidasie%20Telecom%20S.C!5e1!3m2!1sen!2set!4v1753270008247!5m2!1sen!2set"
@@ -97,9 +97,9 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/75">
           <p>© 2025 Hidasie Telecom S.C. All rights reserved.</p>
-          <p className="mt-2 sm:mt-0">
+          <p className="mt-2 sm:mt-0 text-[#FBA71C]/90">
             Connecting Every Home, Business, and Community Across Ethiopia.
           </p>
         </div>

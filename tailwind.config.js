@@ -5,12 +5,12 @@ export default {
     extend: {
       colors: {
         brand: {
-          navy: "#0B2545",
-          dark: "#07172C",
-          gold: "#D4AF37",
-          goldHover: "#C49F27",
-          accent: "#E5A93C",
-          lightBlue: "#134074",
+          navy: "#0358A1",
+          dark: "#024A83",
+          gold: "#FBA71C",
+          goldHover: "#D98A10",
+          accent: "#FBA71C",
+          lightBlue: "#2473B8",
           softBg: "#F8FAFC",
           slate: "#64748B"
         }

@@ -12,19 +12,20 @@ import {
   Smartphone
 } from "lucide-react";
 import { NavLink, useNavigate } from "react-router-dom";
+import { Reveal, RevealItem } from "../components/Reveal";
 
 const AboutPage = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-[#FAFBFD] pb-24">
+    <div className="min-h-screen bg-[#F8FAFC] pb-24">
       {/* Header Banner */}
-      <section className="relative overflow-hidden border-b border-slate-800 bg-gradient-to-r from-[#062c56] to-[#0a4074]  py-14 text-white sm:py-20">
+      <Reveal as="section" className="relative overflow-hidden border-b border-slate-800 bg-gradient-to-r from-[#0358A1] to-[#2473B8]  py-14 text-white sm:py-20">
         {/* Background Decorations */}
         <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full border border-amber-400" />
+          <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full border border-brand-gold" />
 
-          <div className="absolute bottom-0 right-1/4 h-80 w-80 rounded-full bg-amber-400/10 blur-3xl" />
+          <div className="absolute bottom-0 right-1/4 h-80 w-80 rounded-full bg-brand-gold/10 blur-3xl" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -36,7 +37,7 @@ const AboutPage = () => {
             <button
               type="button"
               onClick={() => navigate("/")}
-              className="flex cursor-pointer items-center gap-1 transition-colors hover:text-amber-400"
+              className="flex cursor-pointer items-center gap-1 transition-colors hover:text-brand-gold"
             >
               <Home className="h-3.5 w-3.5" />
               <span>Home</span>
@@ -44,12 +45,12 @@ const AboutPage = () => {
 
             <ChevronRight className="h-3 w-3 text-slate-600" />
 
-            <span className="text-amber-400">About Us</span>
+            <span className="text-brand-gold">About Us</span>
           </nav>
 
           {/* Hero Content */}
           <div className="max-w-3xl">
-            <span className="mb-4 inline-block rounded-full border border-amber-400/30 bg-amber-400/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-400">
+            <span className="mb-4 inline-block rounded-full border border-brand-gold/30 bg-brand-gold/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-gold">
               Our Journey & Leadership
             </span>
 
@@ -64,12 +65,12 @@ const AboutPage = () => {
             </p>
           </div>
         </div>
-      </section>
+      </Reveal>
 
       {/* Main Content */}
       <main className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
         {/* Story & Background */}
-        <section className="mb-16 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+        <Reveal as="section" className="mb-16 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           {/* Building Image */}
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-2xl">
@@ -83,7 +84,7 @@ const AboutPage = () => {
               {/* Image Overlay */}
               <div className="absolute inset-0 flex items-end bg-gradient-to-t from-slate-950/80 via-transparent to-transparent p-6">
                 <div className="text-white">
-                  <span className="block text-xs font-bold uppercase tracking-widest text-amber-400">
+                  <span className="block text-xs font-bold uppercase tracking-widest text-brand-gold">
                     Corporate Headquarters
                   </span>
 
@@ -97,7 +98,7 @@ const AboutPage = () => {
 
           {/* Story Content */}
           <div className="space-y-5 lg:col-span-6">
-            <span className="text-xs font-bold uppercase tracking-widest text-amber-600">
+            <span className="text-xs font-bold uppercase tracking-widest text-brand-goldHover">
               Our Historic Foundation
             </span>
 
@@ -131,7 +132,7 @@ const AboutPage = () => {
                 }}
                 className="flex cursor-pointer items-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-xs font-bold text-white transition-all hover:bg-slate-800"
               >
-                <Play className="h-3.5 w-3.5 fill-current text-amber-400" />
+                <Play className="h-3.5 w-3.5 fill-current text-brand-gold" />
 
                 <span>Watch Corporate Documentary</span>
               </button>
@@ -139,7 +140,7 @@ const AboutPage = () => {
               <button
                 type="button"
                 onClick={() => navigate("/services")}
-                className="flex cursor-pointer items-center gap-2 rounded-xl bg-amber-400 px-5 py-2.5 text-xs font-bold text-slate-950 transition-all hover:bg-amber-500"
+                className="flex cursor-pointer items-center gap-2 rounded-xl bg-brand-gold px-5 py-2.5 text-xs font-bold text-slate-950 transition-all hover:bg-brand-goldHover"
               >
                 <span>Explore Our Services</span>
 
@@ -147,12 +148,12 @@ const AboutPage = () => {
               </button>
             </div>
           </div>
-        </section>
+        </Reveal>
         {/* Vision & Mission */}
-        <section className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <Reveal as="section" stagger={0.1} className="mb-16 grid grid-cols-1 gap-8 md:grid-cols-2">
           {/* Vision Card */}
-          <div className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-8 shadow-sm">
-            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-600">
+          <RevealItem className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-8 shadow-sm">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-brand-gold/10 bg-brand-gold/10 text-brand-goldHover">
               <Compass className="h-6 w-6" />
             </div>
 
@@ -185,10 +186,10 @@ const AboutPage = () => {
                 </span>
               </li>
             </ul>
-          </div>
+          </RevealItem>
 
           {/* Mission Card */}
-          <div className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-8 shadow-sm">
+          <RevealItem className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-8 shadow-sm">
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl border border-sky-200 bg-sky-50 text-sky-600">
               <Target className="h-6 w-6" />
             </div>
@@ -223,12 +224,12 @@ const AboutPage = () => {
                 </span>
               </li>
             </ul>
-          </div>
-        </section>
+          </RevealItem>
+        </Reveal>
         {/* Shareholder Structure */}
-        <section className="mb-16 rounded-3xl border border-slate-800 bg-[#062c56] p-8 text-white sm:p-12">
+        <Reveal as="section" className="mb-16 rounded-3xl border border-slate-800 bg-[#0358A1] p-8 text-white sm:p-12">
           <div className="mb-8 max-w-3xl">
-            <span className="mb-2 block text-xs font-bold uppercase tracking-wider text-amber-400">
+            <span className="mb-2 block text-xs font-bold uppercase tracking-wider text-brand-gold">
               Equity & Shareholder Trust
             </span>
 
@@ -248,7 +249,7 @@ const AboutPage = () => {
           <div className="grid grid-cols-2 gap-6 border-t border-slate-800 pt-6 md:grid-cols-4">
             {/* Shareholders */}
             <div>
-              <span className="block text-3xl font-extrabold text-amber-400 sm:text-4xl">
+              <span className="block text-3xl font-extrabold text-brand-gold sm:text-4xl">
                 2.8K+
               </span>
 
@@ -290,13 +291,13 @@ const AboutPage = () => {
               </span>
             </div>
           </div>
-        </section>
+        </Reveal>
         {/* Team Section */}
-        <section className="bg-[#062c56] px-4 py-16 sm:px-6 lg:px-8">
+        <Reveal as="section" className="bg-[#0358A1] px-4 py-16 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-7xl">
             {/* Team Header */}
             <div className="mx-auto mb-12 max-w-3xl text-center">
-              <span className="mb-3 inline-block text-sm font-bold uppercase tracking-[0.2em] text-[#faa71d]">
+              <span className="mb-3 inline-block text-sm font-bold uppercase tracking-[0.2em] text-[#FBA71C]">
                 Our Team
               </span>
 
@@ -304,7 +305,7 @@ const AboutPage = () => {
                 Team Members
               </h2>
 
-              <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-[#faa71d]" />
+              <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-[#FBA71C]" />
 
               <p className="mt-5 text-base leading-7 text-white/75 sm:text-lg">
                 Our team is composed of experienced professionals who work
@@ -313,7 +314,7 @@ const AboutPage = () => {
             </div>
 
             {/* Team Grid */}
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Reveal as="div" stagger={0.06} className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {/* ================= TEAM MEMBER 1 ================= */}
               {[
                 {
@@ -394,7 +395,7 @@ const AboutPage = () => {
                   image: "/assets/team/H-michael.webp",
                 },
               ].map((member) => (
-                <div
+                <RevealItem
                   key={member.name}
                   className="
                     group
@@ -413,7 +414,7 @@ const AboutPage = () => {
                     hover:shadow-2xl
                     border-b-4
                     border-transparent
-                    hover:border-[#faa71d]
+                    hover:border-[#FBA71C]
                     cursor-pointer
                   "
                 >
@@ -436,7 +437,7 @@ const AboutPage = () => {
                       group-hover:w-[96px]
                       group-hover:rounded-full
                       group-hover:border-[4px]
-                      group-hover:border-[#234d7c]
+                      group-hover:border-[#2473B8]
                       group-hover:shadow-md
                       group-hover:z-30
                     "
@@ -465,7 +466,7 @@ const AboutPage = () => {
                       z-20
                       h-full
                       w-full
-                      bg-[#062c56]
+                      bg-[#0358A1]
                       transition-all
                       duration-500
                       ease-in-out
@@ -499,7 +500,7 @@ const AboutPage = () => {
                         <h3 className="truncate text-sm font-bold text-white">
                           {member.name}
                         </h3>
-                        <p className="truncate text-xs font-semibold text-[#faa71d]">
+                        <p className="truncate text-xs font-semibold text-[#FBA71C]">
                           {member.position}
                         </p>
                       </div>
@@ -516,7 +517,7 @@ const AboutPage = () => {
                           py-1
                           text-xs
                           font-bold
-                          text-[#062c56]
+                          text-[#0358A1]
                           shadow-sm
                         "
                       >
@@ -544,7 +545,7 @@ const AboutPage = () => {
                         <h3 className="text-base font-bold leading-tight text-white">
                           {member.name}
                         </h3>
-                        <p className="mt-1 line-clamp-2 text-xs font-semibold leading-tight text-[#faa71d]">
+                        <p className="mt-1 line-clamp-2 text-xs font-semibold leading-tight text-[#FBA71C]">
                           {member.position}
                         </p>
                       </div>
@@ -562,12 +563,12 @@ const AboutPage = () => {
                               sm:text-sm
                               text-white/95
                               transition-colors
-                              hover:text-[#faa71d]
+                              hover:text-[#FBA71C]
                             "
                           >
                             <Smartphone
                               size={16}
-                              className="shrink-0 text-[#faa71d]"
+                              className="shrink-0 text-[#FBA71C]"
                             />
                             <span className="font-medium tracking-wide">
                               {member.phone}
@@ -584,12 +585,12 @@ const AboutPage = () => {
                               sm:text-sm
                               text-white/95
                               transition-colors
-                              hover:text-[#faa71d]
+                              hover:text-[#FBA71C]
                             "
                           >
                             <Mail
                               size={16}
-                              className="shrink-0 text-[#faa71d]"
+                              className="shrink-0 text-[#FBA71C]"
                             />
                             <span className="truncate font-medium">
                               {member.email}
@@ -604,11 +605,11 @@ const AboutPage = () => {
                       </div>
                     </div>
                   </div>
-                </div>
+                </RevealItem>
               ))}
-            </div>
+            </Reveal>
           </div>
-        </section>
+        </Reveal>
       </main>
     </div>
   );

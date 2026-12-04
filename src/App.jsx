@@ -4,10 +4,10 @@ import MainLayout from "./layouts/MainLayout";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
-// import Services from "./pages/Services";
+import Services from "./pages/Services";
 // import News from "./pages/News";
 // import Partners from "./pages/Partners";
-// import Contact from "./pages/Contact";
+import Contact from "./pages/Contact";
 
 function App() {
   return (
@@ -18,10 +18,11 @@ function App() {
 
         {/* Main Pages */}
         <Route path="/about" element={<About />} />
-        {/* <Route path="/services" element={<Services />} /> */}
+        <Route path="/services" element={<Services />} />
+        <Route path="/contact" element={<Contact />} /> 
         {/*<Route path="/news" element={<News />} />
         <Route path="/partners" element={<Partners />} />
-        <Route path="/contact" element={<Contact />} /> */}
+        */}
       </Route>
     </Routes>
   );

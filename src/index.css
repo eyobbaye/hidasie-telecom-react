@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @keyframes orbitPulse {
   0%, 100% {
     transform: scale(1);
@@ -37,7 +48,8 @@
     transform: translateY(-42.85%);
   }
   64%, 76% {
-    transform: translateY(-57.14%);
+    transform: translateY(-57.14%
+    );
   }
   80%, 92% {
     transform: translateY(-71.42%);
@@ -51,9 +63,9 @@
   .hero-gradient-overlay {
     background: linear-gradient(
       135deg,
-      rgba(7, 23, 44, 0.94) 0%,
-      rgba(11, 37, 69, 0.88) 45%,
-      rgba(19, 64, 116, 0.7) 100%
+      rgba(1, 59, 107, 0.94) 0%,
+      rgba(2, 74, 131, 0.88) 45%,
+      rgba(3, 88, 161, 0.72) 100%
     );
   }
 
@@ -68,7 +80,7 @@
     bottom: -6px;
     width: 48px;
     height: 3px;
-    background-color: #d4af37;
+    background-color: #FBA71C;
     border-radius: 9999px;
   }
 
@@ -82,5 +94,126 @@
 
   .animate-pulse-orbit {
     animation: orbitPulse 3s ease-in-out infinite;
+  }
+}
+
+
+/* our partner  slide  */
+
+.partners-track {
+  animation: partners-scroll 30s linear infinite;
+  width: max-content;
+}
+
+.partners-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes partners-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive speed */
+@media (max-width: 640px) {
+  .partners-track {
+    animation-duration: 20s;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .partners-track {
+    animation: none;
+  }
+}
+/* hero section  */
+
+@media (prefers-reduced-motion: reduce) {
+  #home *,
+  #home *::before,
+  #home *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* GLOBAL SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* RESPECT ACCESSIBILITY SETTINGS */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+
+/* HERO ENTRANCE ANIMATIONS */
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-animate {
+  opacity: 0;
+  animation: heroFadeUp 0.8s ease-out forwards;
+}
+
+.hero-delay-1 {
+  animation-delay: 0.15s;
+}
+
+.hero-delay-2 {
+  animation-delay: 0.3s;
+}
+
+.hero-delay-3 {
+  animation-delay: 0.45s;
+}
+
+.hero-delay-4 {
+  animation-delay: 0.6s;
+}
+
+.hero-delay-5 {
+  animation-delay: 0.75s;
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .hero-animate {
+    opacity: 1;
+    animation: none;
+    transform: none;
   }
 }
