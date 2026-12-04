@@ -16,7 +16,7 @@ jspm_packages/
 .pnpm-store/
 
 # Vite build output directory
-dist/
+dist
 dist-ssr/
 *.local
 
