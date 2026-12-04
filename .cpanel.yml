@@ -4,5 +4,7 @@ deployment:
   tasks:
     - npm ci --include=dev
     - npm run build
+    - test -f dist/.htaccess
     - mkdir -p "$HOME/public_html"
     - cp -R dist/. "$HOME/public_html/"
+    - cp dist/.htaccess "$HOME/public_html/.htaccess"
